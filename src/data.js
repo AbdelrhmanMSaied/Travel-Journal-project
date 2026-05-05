@@ -2,7 +2,7 @@ export default [
     {
         id: 1,
         img: {
-            src: "../public/images/MountFuji.jpeg",
+            src: "/images/MountFuji.jpeg",
             alt: "Mount Fuji"
         },
         title: "Mount Fuji",
@@ -14,7 +14,7 @@ export default [
     {
         id: 2,
         img: {
-            src: "../public/images/SydneyOpera.jpg",
+            src: "/images/SydneyOpera.jpg",
             alt: "Sydney Opera House"
         },
         title: "Sydney Opera House",
@@ -26,7 +26,7 @@ export default [
     {
         id: 3,
         img: {
-            src: "../public/images/Geirangerfjord.jpeg",
+            src: "/images/Geirangerfjord.jpeg",
             alt: "Geirangerfjord"
         },
         title: "Geirangerfjord",
